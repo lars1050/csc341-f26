@@ -8,7 +8,7 @@ This lesson was developed with claude.ai. You are welcome to use a different AI 
 
 In this lab you will use AI-assisted coding to build a graph from a real-world dataset, and implement the breadth-first search (BFS), depth-first search (DFS), and Dijkstra's algorithm. There are questions to be answered related to code development, code analysis, and process reflection.
 
-Deliverables:
+__Deliverables__:
 - Graph implementation in the folder prog11-ai-graphs.
 - A simple readme.md to explain how to use the code.
 - AI prompts in a text file. Submit with the code on gitlab.
@@ -18,13 +18,10 @@ Please read all the directions carefully before starting this assignment. You wi
 
 _Tips for Effective AI Coding (from AI)_
 
-Be specific about language, data structures, and method names in your prompts. Vague prompts produce vague code.
-
-Ask AI to explain its choices, not just write the code. Follow up with: "Why did you use a HashMap here instead of an array?"
-
-Test small before testing large. Build a 5-node graph by hand and verify your algorithms produce the correct output before loading the full dataset.
-
-If AI’s implementation fails on the large dataset, ask it to diagnose the problem: "This runs out of memory on a 2M node graph. What is wrong and how do you fix it?"
+- Be specific about language, data structures, and method names in your prompts. Vague prompts produce vague code.
+- Ask AI to explain its choices, not just write the code. Follow up with: "Why did you use a HashMap here instead of an array?"
+- Test small before testing large. Build a 5-node graph by hand and verify your algorithms produce the correct output before loading the full dataset.
+- If AI’s implementation fails on the large dataset, ask it to diagnose the problem: "This runs out of memory on a 2M node graph. What is wrong and how do you fix it?"
 
 <hr>
 
