@@ -52,8 +52,8 @@ Note the node count, edge count, and whether the graph is directed or weighted â
 | DIMACS NY Road Network | DIMACS | ~264,000 | ~733,000 | Yes | Yes (distance) | BFS, Dijkstra |
 
 - ego-Facebook: https://snap.stanford.edu/data/ego-Facebook.html
-- DIMACS NY Road Network: https://www.diag.uniroma1.it/challenge9/download.shtml
 - com-amazon: https://snap.stanford.edu/data/com-Amazon.html
+- DIMACS NY Road Network: <del>https://www.diag.uniroma1.it/challenge9/download.shtml</del> Pull from this repo instead: https://github.com/lars1050/csc341-f26/blob/main/programming-csc341f26/prog11-ai-graphs/NY_roads_csv.zip
 
 
 **_Read Files to Build A Graph_**
