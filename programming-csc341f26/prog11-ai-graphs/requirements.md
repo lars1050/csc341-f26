@@ -53,7 +53,7 @@ Note the node count, edge count, and whether the graph is directed or weighted â
 
 - ego-Facebook: https://snap.stanford.edu/data/ego-Facebook.html
 - com-amazon: https://snap.stanford.edu/data/com-Amazon.html
-- DIMACS NY Road Network: <del>https://www.diag.uniroma1.it/challenge9/download.shtml</del> Pull from this repo instead: https://github.com/lars1050/csc341-f26/blob/main/programming-csc341f26/prog11-ai-graphs/NY_roads_csv.zip
+- DIMACS NY Road Network: <del>https://www.diag.uniroma1.it/challenge9/download.shtml</del> Pull from this repo instead: https://github.com/lars1050/csc341-f26/blob/main/programming-csc341f26/prog11-ai-graphs/
 
 
 **_Read Files to Build A Graph_**
